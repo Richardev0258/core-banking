@@ -7,7 +7,7 @@ spring:
     driver-class-name: org.sqlite.JDBC
 
   jpa:
-    database-platform: org.hibernate.dialect.SQLiteDialect
+    database-platform: co.credibanco.corebanking.config.SQLiteDialect
     hibernate:
       ddl-auto: update
     show-sql: true
